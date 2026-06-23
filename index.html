@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog de Vôlei</title>
+    <style>
+        /* Reset de Estilos Básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cores Principais (Azul e Amarelo) */
+        :root {
+            --azul-escuro: #0a3d62;
+            --azul-menu: #05263e;
+            --amarelo-ouro: #f6b93b;
+        }
+
+        /* Barra de Navegação */
+        nav {
+            background-color: var(--azul-menu);
+            text-align: center;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--amarelo-ouro);
+        }
+
+        /* Cabeçalho Principal */
+        header {
+            background: linear-gradient(135deg, var(--azul-escuro) 0%, #1e3c72 100%);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--amarelo-ouro);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header h1 span {
+            color: var(--amarelo-ouro);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        /* Contentor do Conteúdo */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Estilo do Artigo/Postagem */
+        article {
+            background-color: white;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-left: 6px solid var(--amarelo-ouro);
+            margin-bottom: 40px;
+        }
+
+        article h2 {
+            color: var(--azul-escuro);
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        .meta-info {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 25px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+
+        .meta-info span {
+            color: var(--azul-escuro);
+            font-weight: bold;
+        }
+
+        article p {
+            font-size: 1.15rem;
+            margin-bottom: 20px;
+            color: #444;
+            text-align: justify;
+        }
+
+        /* Secção da Galeria de Fotos */
+        .gallery-title {
+            color: var(--azul-escuro);
+            margin: 50px 0 25px 0;
+            text-align: center;
+            font-size: 2rem;
+        }
+
+        /* Tabela estruturada para simular a grelha de fotos */
+        .image-grid {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 20px;
+            margin-bottom: 40px;
+        }
+
+        .image-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            width: 50%;
+            vertical-align: top;
+            border-bottom: 4px solid var(--azul-escuro);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .image-caption {
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: var(--azul-escuro);
+            font-size: 1.1rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--azul-escuro);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            border-top: 5px solid var(--amarelo-ouro);
+        }
+
+        footer p {
+            font-size: 0.95rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Artigos</a>
+        <a href="#">Técnicas</a>
+        <a href="#">Sobre Mim</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <header>
+        <h1>Meu Blog de <span>Vôlei</span></h1>
+        <p>Aprende mais rápido e domina a arte do voleibol</p>
+    </header>
+
+    <div class="container">
+       
+        <article>
+            <h2>Como Aprender Vôlei Mais Rápido: O Guia Inicial</h2>
+            <div class="meta-info">Por: <span>Eduarda Tozo</span> | Categoria: Dicas de Treino</div>
+           
+            <p>Boas-vindas ao meu novo blog! Aqui vou partilhar o meu conhecimento sobre vôlei e mostrar-te as melhores estratégias para aprenderes mais rápido a dominar este desporto incrível.</p>
+           
+            <p>Para quem está a começar, o segredo do voleibol não está apenas na força física, mas sim na técnica correta e no posicionamento inteligente em campo. Focar na repetição dos fundamentos básicos — como a manchete precisa, o toque limpo e o serviço consistente — é o caminho mais curto para evoluíres o teu jogo e ganhares confiança para as partidas.</p>
+        </article>
+
+        <h3 class="gallery-title">Fundamentos & Inspiração</h3>
+       
+        <table class="image-grid">
+            <tr>
+                <td class="image-card">
+                    <img src="https://images.unsplash.com/photo-1592656094267-764a45023326?q=80&w=600&auto=format&fit=crop" alt="Ataque no Vôlei">
+                    <div class="image-caption">O Ataque Perfeito</div>
+                </td>
+                <td class="image-card">
+                    <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?q=80&w=600&auto=format&fit=crop" alt="Bola de Vôlei na Rede">
+                    <div class="image-caption">Trabalho de Equipa na Rede</div>
+                </td>
+            </tr>
+            <tr>
+                <td class="image-card">
+                    <img src="https://images.unsplash.com/photo-1544698310-74ea9d1c8258?q=80&w=600&auto=format&fit=crop" alt="Vôlei de Praia">
+                    <div class="image-caption">Controlo e Precisão na Praia</div>
+                </td>
+                <td class="image-card">
+                    <img src="https://images.unsplash.com/photo-1593787406536-3676a152d9cb?q=80&w=600&auto=format&fit=crop" alt="Treino de Toque">
+                    <div class="image-caption">Foco no Toque e Distribuição</div>
+                </td>
+            </tr>
+        </table>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Eduarda Tozo. Todos os direitos reservados.</p>
+        <p>Desenvolvido com paixão pelo desporto.</p>
+    </footer>
+
+</body>
+</html>
